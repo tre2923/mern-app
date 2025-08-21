@@ -1,0 +1,25 @@
+# Node
+node_modules/
+npm-debug.log*
+pnpm-debug.log*
+yarn-error.log*
+
+# Environments
+.env
+.env.*
+server/.env
+
+# Builds
+dist/
+server/dist/
+client/**/dist/
+
+# Client
+client/**/node_modules/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Coverage
+coverage/
